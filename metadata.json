@@ -1,0 +1,6 @@
+{
+  "name": "Football Association of Zambia Ticketing System",
+  "description": "The official online ticketing portal for the Football Association of Zambia (FAZ). Purchase, manage, and verify tickets for the Chipolopolo national team and MTN Super League matches.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
